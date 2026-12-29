@@ -1,0 +1,6 @@
+{
+  "name": "AI Code Doctor",
+  "description": "Smart Code Debugging Assistant powered by Google Gemini AI for debugging, explaining, optimizing, and testing Python, Java, JavaScript, and C++ code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
